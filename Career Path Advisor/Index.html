@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Path Advisor</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="JavaScript.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Career Path Advisor</h1>
+        <p>Discover your ideal career based on your academic strengths</p>
+    </header>
+
+    <div class="container">
+        <div class="form-section">
+            <h2>What subjects are you good at?</h2>
+            <p>Please select 3 subjects you are good at:</p>
+
+            <select id="firstSubject" required>
+                <option value="">-- First Subject --</option>
+                <option value="math">Mathemetics</option>
+                <option value="science">Physical Science</option>
+                <option value="english">English</option>
+                <option value="history">History/Social Studies</option>
+                <option value="technology">Technology/Computers</option>
+                <option value="arts">Arts</option>
+                <option value="accounting">Accounting</option>
+                <option value="geography">Geography</option>
+                <option value="business">Business Studies</option>
+                <option value="agriculture">Agricultural science</option>
+                <option value="biology">Biology</option>
+            </select>
+
+            <select id="secondSubject" required>
+                <option value="">-- Second Subject --</option>
+                <option value="math">Mathemetics</option>
+                <option value="science">Physical Science</option>
+                <option value="english">English</option>
+                <option value="history">History/Social Studies</option>
+                <option value="technology">Technology/Computers</option>
+                <option value="arts">Arts</option>
+                <option value="accounting">Accounting</option>
+                <option value="geography">Geography</option>
+                <option value="business">Business Studies</option>
+                <option value="agriculture">Agricultural science</option>
+                <option value="biology">Biology</option>
+            </select>
+
+            <select id="thirdSubject" required>
+                <option value="">-- Third Subject --</option>
+                <option value="math">Mathemetics</option>
+                <option value="science">Physical Science</option>
+                <option value="english">English</option>
+                <option value="history">History/Social Studies</option>
+                <option value="technology">Technology/Computers</option>
+                <option value="arts">Arts</option>
+                <option value="accounting">Accounting</option>
+                <option value="geography">Geography</option>
+                <option value="business">Business Studies</option>
+                <option value="agriculture">Agricultural science</option>
+                <option value="biology">Biology</option>
+            </select>
+
+            <button onclick="getCareerAdvice()"> Get Career Advice</button>
+        </div>
+
+        <div class="results_section">
+            <h2>Your Career Suggestions</h2>
+            <div id="results"></div>
+
+        </div>
+    </div>
+    
+</body>
+</html>
